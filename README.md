@@ -6,7 +6,7 @@ Je suis étudiante en Master **Systèmes d’Information** à l’Université de
 🌍 Je m’intéresse particulièrement aux projets à impact dans les domaines **de la santé, de l’environnement, de l’analyse territoriale et de l’aide à la décision**.  
 💡 Mon objectif : mobiliser la data, les méthodes quantitatives et la visualisation pour produire des analyses claires, concrètes et utiles.  
 
-# 🎯 Mes ambitions
+# Mes ambitions
 - Développer des projets concrets en **data analysis**, **machine learning**, **économétrie** et **data visualisation**
 - Renforcer mes compétences en **Python**, **SQL**, **statistiques appliquées** et **systèmes d'information**
 - Travailler sur des problématiques à impact, notamment en **santé**, **environnement** et **recherche**
@@ -19,9 +19,9 @@ Je suis étudiante en Master **Systèmes d’Information** à l’Université de
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
-### 🧰 Outils
+### Outils
 ![VSCode](https://img.shields.io/badge/VSCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![PowerBI](https://img.shields.io/badge/PowerBI-F2C811.svg?style=for-the-badge&logo=powerbi&logoColor=black)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
@@ -33,7 +33,7 @@ Je suis étudiante en Master **Systèmes d’Information** à l’Université de
 
 ---
 
-### 💻 Langages
+### Langages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
@@ -43,7 +43,7 @@ Je suis étudiante en Master **Systèmes d’Information** à l’Université de
 
 ---
 
-### 📦 Librairies & environnements Python
+### Librairies & environnements Python
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
@@ -55,11 +55,11 @@ Je suis étudiante en Master **Systèmes d’Information** à l’Université de
 
 ---
 
-### 🌐 Compétences
-- 📊 **Analyse de données** : nettoyage, exploration, structuration, interprétation
-- 📈 **Économétrie & statistiques** : régressions, prévision, analyse appliquée, tests
-- 🧠 **Machine Learning** : classification, clustering, PCA, explicabilité
-- 🎨 **Data visualisation** : Power BI, Plotly, Matplotlib, Streamlit
-- 🗄️ **Bases de données** : SQL, modélisation relationnelle, requêtes, ETL
-- 🧪 **Projets appliqués** : santé, environnement, sciences sociales, aide à la décision
-- ⚙️ **Collaboration & projet** : Git, GitHub, VS Code, documentation technique
+### 🧠 Compétences
+- **Analyse de données** : nettoyage, exploration, structuration, interprétation
+- **Économétrie & statistiques** : régressions, prévision, analyse appliquée, tests
+- **Machine Learning** : classification, clustering, PCA, explicabilité
+- **Data visualisation** : Power BI, Plotly, Matplotlib, Streamlit
+- **Bases de données** : SQL, modélisation relationnelle, requêtes, ETL
+- **Projets appliqués** : santé, environnement, sciences sociales, aide à la décision
+- **Collaboration & projet** : Git, GitHub, VS Code, documentation technique
