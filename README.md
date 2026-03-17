@@ -63,9 +63,3 @@ Je suis étudiante en Master **Systèmes d’Information** à l’Université de
 - 🗄️ **Bases de données** : SQL, modélisation relationnelle, requêtes, ETL
 - 🧪 **Projets appliqués** : santé, environnement, sciences sociales, aide à la décision
 - ⚙️ **Collaboration & projet** : Git, GitHub, VS Code, documentation technique
-
----
-
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=TON_USERNAME_GITHUB&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME_GITHUB&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
